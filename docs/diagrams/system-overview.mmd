@@ -1,0 +1,10 @@
+graph TD
+    Client --> MarketplaceAPI
+    Freelancer --> MarketplaceAPI
+    MarketplaceAPI --> RankingService
+    MarketplaceAPI --> ContractService
+    ContractService --> EscrowLedger
+    ContractService --> DisputeService
+    ContractService --> MessagingService
+    EscrowLedger --> PayoutProvider
+    DisputeService --> ReputationService

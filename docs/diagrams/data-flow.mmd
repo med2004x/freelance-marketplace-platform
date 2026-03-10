@@ -1,0 +1,9 @@
+flowchart LR
+    JobPost --> ProposalRanking
+    ProposalRanking --> ContractAward
+    ContractAward --> MilestoneFunding
+    MilestoneFunding --> DeliveryReview
+    DeliveryReview --> Settlement
+    DeliveryReview --> DisputeCase
+    Settlement --> ReputationUpdate
+    DisputeCase --> ReputationUpdate
