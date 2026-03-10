@@ -1,0 +1,8 @@
+flowchart TD
+    ParticipantBoundary["Client and freelancer boundary"] --> MarketplaceBoundary["Marketplace API boundary"]
+    MarketplaceBoundary --> SearchBoundary["Search and ranking boundary"]
+    MarketplaceBoundary --> ContractBoundary["Contract boundary"]
+    ContractBoundary --> EscrowBoundary["Escrow and ledger boundary"]
+    ContractBoundary --> DisputeBoundary["Dispute boundary"]
+    DisputeBoundary --> ReputationBoundary["Reputation boundary"]
+    MarketplaceBoundary --> MessagingBoundary["Messaging boundary"]

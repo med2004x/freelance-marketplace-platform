@@ -10,6 +10,16 @@ Two-sided marketplaces fail when trust systems are bolted on after growth. Propo
 
 See [`docs/diagrams/system-overview.mmd`](docs/diagrams/system-overview.mmd).
 
+## Documentation Index
+
+- [`docs/architecture.md`](docs/architecture.md)
+- [`docs/system-design.md`](docs/system-design.md)
+- [`docs/data-model.md`](docs/data-model.md)
+- [`docs/scaling.md`](docs/scaling.md)
+- [`docs/operations.md`](docs/operations.md)
+- [`docs/security.md`](docs/security.md)
+- Diagram pack in [`docs/diagrams/`](docs/diagrams/)
+
 ## Key Design Decisions
 
 - Proposal ranking is separated from contract execution so search latency does not inherit payment or escrow dependencies.

@@ -1,0 +1,35 @@
+graph TD
+    subgraph Edge
+        WebClients
+        MobileClients
+        APIGateway
+    end
+    subgraph Core
+        MarketplaceAPI
+        RankingService
+        ContractService
+        EscrowLedger
+        DisputeService
+        MessagingService
+        ReputationService
+    end
+    subgraph Data
+        PostgreSQL
+        Kafka
+        Redis
+        OpenSearch
+        ObjectStorage
+    end
+    WebClients --> APIGateway
+    MobileClients --> APIGateway
+    APIGateway --> MarketplaceAPI
+    MarketplaceAPI --> RankingService
+    MarketplaceAPI --> ContractService
+    ContractService --> EscrowLedger
+    ContractService --> DisputeService
+    MarketplaceAPI --> MessagingService
+    EscrowLedger --> PostgreSQL
+    DisputeService --> ObjectStorage
+    RankingService --> OpenSearch
+    Core --> Kafka
+    MessagingService --> Redis

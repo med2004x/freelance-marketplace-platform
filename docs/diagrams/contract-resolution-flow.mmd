@@ -1,0 +1,13 @@
+sequenceDiagram
+    Client->>MarketplaceAPI: Accept proposal
+    MarketplaceAPI->>ContractService: Create contract and milestone plan
+    ContractService->>EscrowLedger: Reserve milestone funds
+    EscrowLedger-->>ContractService: Funding confirmed
+    Freelancer->>ContractService: Mark delivery submitted
+    Client->>ContractService: Accept delivery
+    ContractService->>EscrowLedger: Release funds
+    alt dispute opened
+        Client->>DisputeService: Open dispute
+        DisputeService->>EscrowLedger: Freeze release
+        DisputeService-->>ReputationService: Emit dispute outcome
+    end
